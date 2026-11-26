@@ -4,7 +4,7 @@
 
 <br/>
 
-```bash
+bash
 $ whoami
 > Matin | Founder & Full-Stack Developer
 
