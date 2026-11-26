@@ -234,4 +234,3 @@ $ echo "Thanks for visiting my profile."
 <br/><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:0b2929,100:00d9a6&height=120&section=footer" /><sub>Designed & Engineered by Matin | NO22</sub>
 
 </div>
-```
