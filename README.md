@@ -56,7 +56,7 @@ Frontend Engineering
 
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark" />
-</p>Backend & Database
+</p>Backend & Database ddd
 
 <p>
   <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,prisma&theme=dark" />
